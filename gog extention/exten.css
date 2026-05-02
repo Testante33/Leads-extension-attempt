@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    min-width: 400px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    border: 1.5px solid #173885;
+    margin-bottom: 2px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+button {
+    border: 1px solid #173885;
+    background-color: #173885;
+    color: white;
+    padding: 10px 20px;
+    font-weight: bold;
+
+}
+
+#dlt-btn {
+    background: white;
+    color: #173885;
+
+}
+
+ul {
+    margin-top: 20px;
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    margin-top: 5px;
+}
+
+a {
+    color: #173885;
+}
